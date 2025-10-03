@@ -1,0 +1,30 @@
+.btn{
+    background-color:olivedrab 
+}
+.n{
+    word-spacing: 250px;
+    background-color: gray;
+    padding: 20px;
+    margin: 30px;
+    font-size: 15px;  
+
+}
+.a{
+    color: black
+}
+.About{
+     
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: oblique;
+}
+.p{
+    font-style: oblique;
+    font-weight: 400; 
+    font-family: "Bebas Neue", sans-serif;
+}
+.div{
+    background-color:gray
+    
+}
+
